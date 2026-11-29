@@ -1804,3 +1804,109 @@ section>h2 {
   --fondo1: #123a25;
   --texto-oscuro: #07140d;
 }
+
+/* ===== SALÓN DE CAMPEONES ===== */
+.salon-titulo {
+  text-align: center;
+  font-weight: 900;
+  letter-spacing: 3px;
+  margin-bottom: 2rem;
+}
+
+.salon-categoria {
+  margin-bottom: 3rem;
+}
+
+.salon-cat-titulo {
+  font-size: 1.1rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1.25rem;
+  border-bottom: 2px solid currentColor;
+}
+
+.foto-podio {
+  position: relative;
+  overflow: hidden;
+  border-radius: 18px;
+  aspect-ratio: 4 / 3;
+  cursor: zoom-in;
+  border: 4px solid var(--marco);
+  box-shadow: 0 0 20px color-mix(in srgb, var(--marco) 45%, transparent), 0 10px 25px rgba(0, 0, 0, .25);
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.foto-podio:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 32px color-mix(in srgb, var(--marco) 70%, transparent), 0 14px 30px rgba(0, 0, 0, .3);
+}
+
+.foto-podio img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 35%;
+  transition: transform .5s ease;
+}
+
+.foto-podio:hover img {
+  transform: scale(1.04);
+}
+
+.podio-oro {
+  --marco: #d4a017;
+  --marco2: #f7d774;
+}
+
+.podio-plata {
+  --marco: #9aa4b1;
+  --marco2: #e3e8ee;
+}
+
+.podio-badge {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  padding: 0.3rem 0.9rem;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--marco), var(--marco2));
+  color: #1a1a1a;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, .35);
+}
+
+.podio-info {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding: 2.5rem 1.1rem 0.9rem;
+  background: linear-gradient(transparent, rgba(0, 0, 0, .85));
+  color: #fff;
+}
+
+.podio-equipo {
+  font-size: 1.5rem;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.podio-score {
+  padding: 0.15rem 0.6rem;
+  border-radius: 8px;
+  background: var(--marco);
+  color: #1a1a1a;
+  font-weight: 900;
+}
+
+@media (max-width: 767.98px) {
+  .podio-equipo {
+    font-size: 1.2rem;
+  }
+}
